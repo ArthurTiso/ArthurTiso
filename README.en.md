@@ -42,14 +42,14 @@ I'm always building something, from web and back-end applications to AI projects
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="A round of Ouviu? in progress"></a>
+      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Ouviu? home screen"></a>
       <br><br><strong>Ouviu?</strong>
       <br>Guess the song from half a second of audio, with your own Spotify songs or without a login.
       <br><br><sub>React · TypeScript · Vite · PWA</sub>
       <br><br><a href="https://guess-spotify.vercel.app">Open</a> · <a href="https://github.com/ArthurTiso/Guess-Spotify">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Pokémon collection"></a>
+      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Pokédex Web home screen"></a>
       <br><br><strong>Pokédex Web</strong>
       <br>Full stack CRUD app for Pokémon, regions and teams, with its own API, login and guest mode.
       <br><br><sub>React · Express · Prisma · PostgreSQL</sub>
@@ -58,11 +58,11 @@ I'm always building something, from web and back-end applications to AI projects
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArthurTiso/TriceratopsV1-Base"><img src="assets/spino.webp" alt="Spino dashboard at the moment of failure, in a simulated test"></a>
-      <br><br><strong>Spino, Module 2</strong>
-      <br>The basis of my final degree project: an edge layer that reads sensors, shows a live dashboard and sends the data to the web.
-      <br><br><sub>Python · Streamlit · Raspberry Pi · Arduino</sub>
-      <br><br><a href="https://github.com/ArthurTiso/TriceratopsV1-Base">Code</a>
+      <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" alt="Actual and predicted popularity of a song"></a>
+      <br><br><strong>Spotify Popularity</strong>
+      <br>Machine learning that estimates how popular a song is, with plain-language explanations from an LLM.
+      <br><br><sub>Python · scikit-learn · SHAP · Streamlit</sub>
+      <br><br><a href="https://carcdsi-spotify-popularity.streamlit.app/">Open</a> · <a href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" alt="Studymons home screen"></a>
@@ -76,7 +76,7 @@ I'm always building something, from web and back-end applications to AI projects
 
 **More projects**
 
-- [Spotify Popularity](https://github.com/ArthurTiso/carcdsi-spotify-popularity): machine learning and an LLM over 114,000 track records
+- [Spino, Module 2](https://github.com/ArthurTiso/TriceratopsV1-Base): the basis of my final degree project, an edge layer that reads sensors and sends the data to the web
 - [Coleta Maluca](https://github.com/felsslef/GameJamIf2026): co-op recycling game, winner of the 2026 Game Jam
 - [Certificate Generator](https://github.com/ArthurTiso/Gerador-de-Certificados): issued more than 120 certificates in one go at the school where I interned
 - [Flight Price Management](https://github.com/ArthurTiso/Basic-ABAP-Programming-Course): an OData service in ABAP, built with the RAP model

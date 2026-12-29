@@ -42,14 +42,14 @@ Desenvolvo projetos constantemente, desde aplicações web e back-end a soluçõ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Partida do Ouviu? em andamento"></a>
+      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Tela inicial do Ouviu?"></a>
       <br><br><strong>Ouviu?</strong>
       <br>Jogo de adivinhar a música a partir de meio segundo de áudio, com as suas músicas do Spotify ou sem login.
       <br><br><sub>React · TypeScript · Vite · PWA</sub>
       <br><br><a href="https://guess-spotify.vercel.app">Abrir</a> · <a href="https://github.com/ArthurTiso/Guess-Spotify">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Coleção de pokémons"></a>
+      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Tela inicial da Pokédex Web"></a>
       <br><br><strong>Pokédex Web</strong>
       <br>CRUD full stack de pokémons, regiões e times, com API própria, login e modo convidado.
       <br><br><sub>React · Express · Prisma · PostgreSQL</sub>
@@ -58,11 +58,11 @@ Desenvolvo projetos constantemente, desde aplicações web e back-end a soluçõ
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArthurTiso/TriceratopsV1-Base"><img src="assets/spino.webp" alt="Painel do Spino no momento da ruptura, em um ensaio simulado"></a>
-      <br><br><strong>Spino, Módulo 2</strong>
-      <br>Base do meu TCC: camada de borda que lê sensores, mostra tudo em um painel ao vivo e envia os dados à web.
-      <br><br><sub>Python · Streamlit · Raspberry Pi · Arduino</sub>
-      <br><br><a href="https://github.com/ArthurTiso/TriceratopsV1-Base">Código</a>
+      <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" alt="Popularidade real e prevista de uma música"></a>
+      <br><br><strong>Popularidade no Spotify</strong>
+      <br>Machine learning que estima a popularidade de uma música, com explicações em linguagem comum feitas por uma LLM.
+      <br><br><sub>Python · scikit-learn · SHAP · Streamlit</sub>
+      <br><br><a href="https://carcdsi-spotify-popularity.streamlit.app/">Abrir</a> · <a href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Código</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" alt="Tela inicial do Studymons"></a>
@@ -76,7 +76,7 @@ Desenvolvo projetos constantemente, desde aplicações web e back-end a soluçõ
 
 **Outros projetos**
 
-- [Popularidade no Spotify](https://github.com/ArthurTiso/carcdsi-spotify-popularity): machine learning e LLM sobre 114 mil registros de músicas
+- [Spino, Módulo 2](https://github.com/ArthurTiso/TriceratopsV1-Base): base do meu TCC, uma camada de borda que lê sensores e envia os dados à web
 - [Coleta Maluca](https://github.com/felsslef/GameJamIf2026): jogo cooperativo de reciclagem, vencedor da Game Jam 2026
 - [Gerador de Certificados](https://github.com/ArthurTiso/Gerador-de-Certificados): emitiu mais de 120 certificados de uma vez na escola em que estagiei
 - [Gestão de Preços de Voos](https://github.com/ArthurTiso/Basic-ABAP-Programming-Course): serviço OData em ABAP, com o modelo RAP

@@ -30,16 +30,35 @@ Desenvolvo projetos constantemente, desde aplicações web e back-end a soluçõ
 
 ## Projetos
 
-<p align="center">
-  <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" width="24%" alt="Ouviu?"></a>
-  <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" width="24%" alt="Pokédex Web"></a>
-  <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" width="24%" alt="Popularidade no Spotify"></a>
-  <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" width="24%" alt="Studymons"></a>
-</p>
-
-- [**Ouviu?**](https://guess-spotify.vercel.app): adivinhe a música a partir de meio segundo de áudio ([código](https://github.com/ArthurTiso/Guess-Spotify))
-- [**Pokédex Web**](https://projeto-pokedex-web2.vercel.app): CRUD full stack de pokémons, regiões e times ([código](https://github.com/ArthurTiso/projeto-pokedex-Web2))
-- [**Popularidade no Spotify**](https://carcdsi-spotify-popularity.streamlit.app/): machine learning e LLM sobre 114 mil registros de músicas ([código](https://github.com/ArthurTiso/carcdsi-spotify-popularity))
-- [**Studymons**](https://studymons.vercel.app): conteúdo escolar em forma de jogo, feito em 30 horas de hackathon ([código](https://github.com/vinikyo/studymons))
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Ouviu?"></a>
+      <br><strong>Ouviu?</strong>
+      <br><sub>Adivinhe a música a partir de meio segundo de áudio</sub>
+      <br><sub><a href="https://guess-spotify.vercel.app">Abrir</a> · <a href="https://github.com/ArthurTiso/Guess-Spotify">Código</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Pokédex Web"></a>
+      <br><strong>Pokédex Web</strong>
+      <br><sub>CRUD full stack de pokémons, regiões e times</sub>
+      <br><sub><a href="https://projeto-pokedex-web2.vercel.app">Abrir</a> · <a href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Código</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" alt="Popularidade Spotify"></a>
+      <br><strong>Popularidade Spotify</strong>
+      <br><sub>Machine learning e LLM sobre 114 mil registros de músicas</sub>
+      <br><sub><a href="https://carcdsi-spotify-popularity.streamlit.app/">Abrir</a> · <a href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Código</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" alt="Studymons"></a>
+      <br><strong>Studymons</strong>
+      <br><sub>Conteúdo escolar em forma de jogo, feito em um hackathon</sub>
+      <br><sub><a href="https://studymons.vercel.app">Abrir</a> · <a href="https://github.com/vinikyo/studymons">Código</a></sub>
+    </td>
+  </tr>
+</table>
 
 Os outros, como Spino e Coleta Maluca, estão no [portfólio](https://arthurtiso.github.io/portfolio/).

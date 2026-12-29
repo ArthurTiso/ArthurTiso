@@ -30,16 +30,35 @@ I'm always building something, from web and back-end applications to AI projects
 
 ## Projects
 
-<p align="center">
-  <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" width="24%" alt="Ouviu?"></a>
-  <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" width="24%" alt="Pokédex Web"></a>
-  <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" width="24%" alt="Spotify Popularity"></a>
-  <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" width="24%" alt="Studymons"></a>
-</p>
-
-- [**Ouviu?**](https://guess-spotify.vercel.app): guess the song from half a second of audio ([code](https://github.com/ArthurTiso/Guess-Spotify))
-- [**Pokédex Web**](https://projeto-pokedex-web2.vercel.app): full stack CRUD app for Pokémon, regions and teams ([code](https://github.com/ArthurTiso/projeto-pokedex-Web2))
-- [**Spotify Popularity**](https://carcdsi-spotify-popularity.streamlit.app/): machine learning and an LLM over 114,000 track records ([code](https://github.com/ArthurTiso/carcdsi-spotify-popularity))
-- [**Studymons**](https://studymons.vercel.app): school content turned into a game, built in a 30-hour hackathon ([code](https://github.com/vinikyo/studymons))
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Ouviu?"></a>
+      <br><strong>Ouviu?</strong>
+      <br><sub>Guess the song from half a second of audio</sub>
+      <br><sub><a href="https://guess-spotify.vercel.app">Open</a> · <a href="https://github.com/ArthurTiso/Guess-Spotify">Code</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Pokédex Web"></a>
+      <br><strong>Pokédex Web</strong>
+      <br><sub>Full stack CRUD app for Pokémon, regions and teams</sub>
+      <br><sub><a href="https://projeto-pokedex-web2.vercel.app">Open</a> · <a href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Code</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" alt="Spotify Popularity"></a>
+      <br><strong>Spotify Popularity</strong>
+      <br><sub>Machine learning and an LLM over 114,000 track records</sub>
+      <br><sub><a href="https://carcdsi-spotify-popularity.streamlit.app/">Open</a> · <a href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Code</a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" alt="Studymons"></a>
+      <br><strong>Studymons</strong>
+      <br><sub>School content turned into a game, built at a hackathon</sub>
+      <br><sub><a href="https://studymons.vercel.app">Open</a> · <a href="https://github.com/vinikyo/studymons">Code</a></sub>
+    </td>
+  </tr>
+</table>
 
 The others, such as Spino and Coleta Maluca, are in my [portfolio](https://arthurtiso.github.io/portfolio/?lang=en).

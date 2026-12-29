@@ -20,72 +20,26 @@ I have a degree in **Systems Analysis and Development** from IFSP, the Federal I
 
 I'm always building something, from web and back-end applications to AI projects and even games. Right now I'm focused on **full stack development** and **ABAP**, and I never stop learning.
 
-## Highlights
+- **1st place** at the IFSP Caraguatatuba Game Jams in 2025 and 2026
+- **2nd place** at the 2025 hackathon
+- Work on Spino, the basis of my final degree project, presented at **CONICT** and **SICLN** 2026
 
-- **1st place** at the IFSP Caraguatatuba Game Jams in 2025, with Capis vs Lixos, and 2026, with [Coleta Maluca](https://github.com/felsslef/GameJamIf2026)
-- **2nd place** at the 2025 hackathon, with ConecTur
-- Work on Spino presented at two academic conferences, **CONICT** and **SICLN** 2026
-- Studying for the **SAP ABAP Cloud** certification
-
-## Skills
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,java,python,prisma,postgres,arduino,raspberrypi,docker,linux,git&perline=15" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, Java, Python, Prisma, PostgreSQL, Arduino, Raspberry Pi, Docker, Linux, Git">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,java,python,postgres,docker,git" alt="JavaScript, TypeScript, React, Next.js, Node.js, Java, Python, PostgreSQL, Docker, Git">
 </p>
-
-**SAP:** ABAP OO, CDS Views, RAP, OData, Fiori Elements<br>
-**Data and AI:** Pandas, scikit-learn, Streamlit, LLM integration<br>
-**Games and management:** GameMaker, Scrum, Product Owner
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" alt="Ouviu? home screen"></a>
-      <br><br><strong>Ouviu?</strong>
-      <br>Guess the song from half a second of audio, with your own Spotify songs or without a login.
-      <br><br><sub>React · TypeScript · Vite · PWA</sub>
-      <br><br><a href="https://guess-spotify.vercel.app">Open</a> · <a href="https://github.com/ArthurTiso/Guess-Spotify">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" alt="Pokédex Web home screen"></a>
-      <br><br><strong>Pokédex Web</strong>
-      <br>Full stack CRUD app for Pokémon, regions and teams, with its own API, login and guest mode.
-      <br><br><sub>React · Express · Prisma · PostgreSQL</sub>
-      <br><br><a href="https://projeto-pokedex-web2.vercel.app">Open</a> · <a href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" alt="Actual and predicted popularity of a song"></a>
-      <br><br><strong>Spotify Popularity</strong>
-      <br>Machine learning that estimates how popular a song is, with plain-language explanations from an LLM.
-      <br><br><sub>Python · scikit-learn · SHAP · Streamlit</sub>
-      <br><br><a href="https://carcdsi-spotify-popularity.streamlit.app/">Open</a> · <a href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" alt="Studymons home screen"></a>
-      <br><br><strong>Studymons</strong>
-      <br>A platform where elementary and middle school students practice school content by playing. I was team lead and Product Owner.
-      <br><br><sub>Next.js · React · Prisma · PostgreSQL</sub>
-      <br><br><a href="https://studymons.vercel.app">Open</a> · <a href="https://github.com/vinikyo/studymons">Code</a>
-    </td>
-  </tr>
-</table>
-
-**More projects**
-
-- [Spino, Module 2](https://github.com/ArthurTiso/TriceratopsV1-Base): the basis of my final degree project, an edge layer that reads sensors and sends the data to the web
-- [Coleta Maluca](https://github.com/felsslef/GameJamIf2026): co-op recycling game, winner of the 2026 Game Jam
-- [Certificate Generator](https://github.com/ArthurTiso/Gerador-de-Certificados): issued more than 120 certificates in one go at the school where I interned
-- [Flight Price Management](https://github.com/ArthurTiso/Basic-ABAP-Programming-Course): an OData service in ABAP, built with the RAP model
-
-Images and details of each one are in my [portfolio](https://arthurtiso.github.io/portfolio/?lang=en).
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/rodape-noite.png">
-    <img src="assets/rodape-dia.png" width="100%" alt="Pixel art of a crab at the seashore">
-  </picture>
+  <a href="https://guess-spotify.vercel.app"><img src="assets/ouviu.webp" width="24%" alt="Ouviu?"></a>
+  <a href="https://projeto-pokedex-web2.vercel.app"><img src="assets/pokedex.webp" width="24%" alt="Pokédex Web"></a>
+  <a href="https://carcdsi-spotify-popularity.streamlit.app/"><img src="assets/popularidade.webp" width="24%" alt="Spotify Popularity"></a>
+  <a href="https://studymons.vercel.app"><img src="assets/studymons.webp" width="24%" alt="Studymons"></a>
 </p>
+
+- [**Ouviu?**](https://guess-spotify.vercel.app): guess the song from half a second of audio ([code](https://github.com/ArthurTiso/Guess-Spotify))
+- [**Pokédex Web**](https://projeto-pokedex-web2.vercel.app): full stack CRUD app for Pokémon, regions and teams ([code](https://github.com/ArthurTiso/projeto-pokedex-Web2))
+- [**Spotify Popularity**](https://carcdsi-spotify-popularity.streamlit.app/): machine learning and an LLM over 114,000 track records ([code](https://github.com/ArthurTiso/carcdsi-spotify-popularity))
+- [**Studymons**](https://studymons.vercel.app): school content turned into a game, built in a 30-hour hackathon ([code](https://github.com/vinikyo/studymons))
+
+The others, such as Spino and Coleta Maluca, are in my [portfolio](https://arthurtiso.github.io/portfolio/?lang=en).
